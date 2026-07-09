@@ -1,0 +1,13 @@
+{
+  "name": "monarkiya-mhrlk-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smart contract MVP for Monarkiyang Maharlika.",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test -vvv",
+    "fmt": "forge fmt",
+    "snapshot": "forge snapshot",
+    "clean": "forge clean"
+  }
+}
